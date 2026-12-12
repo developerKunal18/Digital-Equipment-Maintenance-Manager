@@ -1,0 +1,30 @@
+1. Features
+- Register and manage equipment.
+- Store equipment serial numbers and purchase dates.
+- Assign equipment to departments.
+- Schedule preventive maintenance.
+- Record repair and service history.
+- Track maintenance expenses.
+- Update equipment conditions.
+- Search equipment by name or serial number.
+- View upcoming and overdue maintenance.
+- Generate department-wise reports.
+- Export maintenance history to CSV
+
+2. Folder Structure
+Day413_Equipment_Maintenance_Manager/
+│
+├── main.py
+├── maintenance_manager.py
+├── storage.py
+├── validators.py
+│
+├── data/
+│   └── .gitkeep
+│
+├── exports/
+│   └── .gitkeep
+│
+├── requirements.txt
+├── .gitignore
+└── README.md
