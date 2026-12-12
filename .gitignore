@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Private equipment records
+data/maintenance_data.json
+data/maintenance_data.tmp
+
+# Generated reports
+exports/*.csv
